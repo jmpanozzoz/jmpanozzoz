@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#e7e6df"/>
+  <rect x="57" y="59" width="686" height="386" rx="7" fill="#c7c9c1"/>
+  <rect x="54" y="54" width="686" height="386" rx="7" fill="#f5f3ea" stroke="#a3a69a"/>
+  <path d="M55 111h684M55 296h684" stroke="#c8c9bf"/>
+  <g font-family="monospace" font-size="20" fill="#34433f">
+    <text x="84" y="90">tachyon_api</text>
+    <text x="655" y="90">.py</text>
+  </g>
+  <path d="M92 139v126" stroke="#b4b7aa" stroke-width="2"/>
+  <g font-family="monospace" font-size="26" fill="#343b36">
+    <text x="115" y="164" fill="#735328">@app.get(<tspan fill="#496956">"/hello"</tspan>)</text>
+    <text x="115" y="207"><tspan fill="#505b7c">async def</tspan> hello():</text>
+    <text x="164" y="251"><tspan fill="#505b7c">return</tspan> {<tspan fill="#496956">"ok"</tspan>: True}</text>
+  </g>
+  <rect x="79" y="318" width="636" height="97" rx="5" fill="#29342f"/>
+  <g fill="none" stroke="#aebcaf" stroke-width="2">
+    <path d="M220 351h111l-7-5m7 5-7 5M470 350h103l-7-5m7 5-7 5"/>
+    <path d="M573 383H471l7-5m-7 5 7 5M332 383H220l7-5m-7 5 7 5" opacity=".65"/>
+  </g>
+  <g fill="#f1ecde" font-family="monospace" font-size="23">
+    <text x="111" y="374">HTTP</text>
+    <text x="367" y="374" fill="#ddc49b">ASGI</text>
+    <text x="607" y="374">app</text>
+  </g>
+</svg>

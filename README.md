@@ -1,18 +1,25 @@
-README de perfil
-# Juan Manuel Panozzo Zenere
+<a href="https://juanpanozzo.dev/en/"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hero-still-dark-m.svg"><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/hero-still-light-m.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/hero-still-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero-still-light.svg"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hero-dark-m.svg"><source media="(max-width: 600px)" srcset="./assets/hero-light-m.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" alt="Juan Manuel Panozzo Zenere. Backend Architect, AI Systems Engineer, HealthTech Founder, AdTech Tech Lead and Full-Stack Builder. Concordia, Argentina, working remotely." width="100%"></picture></a>
 
-I lead the backend at GroovinAds, which handles millions of bid requests a day,
-and I founded Esus Health, a clinical API built on HL7 FHIR.
-I work from Concordia, Argentina, with teams anywhere.
+I taught myself to code by modifying game servers. Today I lead the backend at **GroovinAds**, which handles millions of bid requests a day, and I founded **[Esus Health](https://esus.health)**, a clinical API built on HL7 FHIR. I work from Concordia, Argentina, with teams anywhere.
 
-**Building**
-- [Esus Health](https://esus.health): clinical API on HL7 FHIR
-- [TachyonAPI](https://github.com/jmpanozzoz/tachyon_api): typed async Python framework
-- [Gitten](https://github.com/jmpanozzoz/gitten): Git assistant for the terminal
+<h3><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/label-building-dark-m.svg"><source media="(max-width: 600px)" srcset="./assets/label-building-light-m.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/label-building-dark.svg"><img src="./assets/label-building-light.svg" alt="Building" width="100%"></picture></h3>
 
-**Writing**
-- [From 153 to 27 megs](https://juanpanozzo.dev/en/notes/bun-compile-api/)
-- [One appointment, two screens](https://juanpanozzo.dev/en/notes/myclinic-calendar/)
-- [“Asthma” is not data](https://juanpanozzo.dev/en/notes/clinical-terminology/)
+<a href="https://esus.health"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-esus-dark-m.svg"><source media="(max-width: 600px)" srcset="./assets/project-esus-light-m.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-esus-dark.svg"><img src="./assets/project-esus-light.svg" alt="Esus Health: Clinical API built on HL7 FHIR, and MyClinic, the app that puts it to work in a practice." width="100%"></picture></a>
 
-[juanpanozzo.dev](https://juanpanozzo.dev) · [LinkedIn](https://www.linkedin.com/in/juan-manuel-panozzo-zenere)
+<a href="https://github.com/jmpanozzoz/tachyon_api"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-tachyon-dark-m.svg"><source media="(max-width: 600px)" srcset="./assets/project-tachyon-light-m.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-tachyon-dark.svg"><img src="./assets/project-tachyon-light.svg" alt="TachyonAPI: Typed async Python framework, on Starlette and msgspec." width="100%"></picture></a>
+
+<a href="https://github.com/jmpanozzoz/gitten"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-gitten-dark-m.svg"><source media="(max-width: 600px)" srcset="./assets/project-gitten-light-m.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-gitten-dark.svg"><img src="./assets/project-gitten-light.svg" alt="Gitten: Git assistant for the terminal: the few commands you use every day, from the keyboard." width="100%"></picture></a>
+
+<h3><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/label-writing-dark-m.svg"><source media="(max-width: 600px)" srcset="./assets/label-writing-light-m.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/label-writing-dark.svg"><img src="./assets/label-writing-light.svg" alt="Writing" width="100%"></picture></h3>
+
+<a href="https://juanpanozzo.dev/en/notes/bun-compile-api/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/note-bun-dark-m.svg"><source media="(max-width: 600px)" srcset="./assets/note-bun-light-m.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/note-bun-dark.svg"><img src="./assets/note-bun-light.svg" alt="From 153 to 27 megs (Performance · Bun)" width="100%"></picture></a>
+
+<a href="https://juanpanozzo.dev/en/notes/myclinic-calendar/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/note-calendar-dark-m.svg"><source media="(max-width: 600px)" srcset="./assets/note-calendar-light-m.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/note-calendar-dark.svg"><img src="./assets/note-calendar-light.svg" alt="One appointment, two screens (Product · MyClinic)" width="100%"></picture></a>
+
+<a href="https://juanpanozzo.dev/en/notes/clinical-terminology/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/note-asthma-dark-m.svg"><source media="(max-width: 600px)" srcset="./assets/note-asthma-light-m.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/note-asthma-dark.svg"><img src="./assets/note-asthma-light.svg" alt="“Asthma” is not data (Interoperability · FHIR)" width="100%"></picture></a>
+
+<h3><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/label-elsewhere-dark-m.svg"><source media="(max-width: 600px)" srcset="./assets/label-elsewhere-light-m.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/label-elsewhere-dark.svg"><img src="./assets/label-elsewhere-light.svg" alt="Elsewhere" width="100%"></picture></h3>
+
+<a href="https://juanpanozzo.dev/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-site-dark.svg"><img src="./assets/link-site-light.svg" alt="juanpanozzo.dev" height="44"></picture></a>
+<a href="https://juanpanozzo.dev/en/cv/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-resume-dark.svg"><img src="./assets/link-resume-light.svg" alt="Résumé" height="44"></picture></a>
+<a href="https://www.linkedin.com/in/juan-manuel-panozzo-zenere/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg"><img src="./assets/link-linkedin-light.svg" alt="LinkedIn" height="44"></picture></a>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#1b1e1c"/>
+  <rect x="55" y="52" width="690" height="396" rx="8" fill="#232724" stroke="#60665c"/>
+  <path d="M56 104h688M56 383h688" stroke="#494f46"/>
+  <g fill="none" stroke="#cac4aa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m80 74 8 7-8 7m14 0h11"/>
+  </g>
+  <g font-family="monospace" font-size="20" fill="#d6d9c9">
+    <text x="124" y="88">gitten</text>
+    <text x="638" y="88" fill="#a1ab98">HEAD</text>
+  </g>
+  <!-- A topic branch diverges and rejoins the trunk. -->
+  <path d="M128 141v207" stroke="#a7b8a2" stroke-width="4"/>
+  <path d="M128 163c0 25 51 22 51 49v40c0 26-51 25-51 52" fill="none" stroke="#d6b782" stroke-width="4"/>
+  <g fill="#232724" stroke="#b6c4ae" stroke-width="3">
+    <circle cx="128" cy="163" r="8"/><circle cx="128" cy="245" r="8"/><circle cx="128" cy="305" r="8"/>
+  </g>
+  <circle cx="179" cy="225" r="8" fill="#d6b782"/>
+  <path d="M226 129v227" stroke="#4a5048"/>
+  <rect x="247" y="180" width="460" height="56" rx="4" fill="#364039"/>
+  <rect x="247" y="180" width="4" height="56" fill="#d6b782"/>
+  <g font-family="monospace" font-size="24" fill="#bac2b3">
+    <text x="280" y="157">Sync</text>
+    <text x="281" y="216" fill="#f2eddf">New Branch</text>
+    <text x="280" y="272">Switch</text>
+    <text x="280" y="326">Stash</text>
+  </g>
+  <path d="m676 203 6 5-6 5" fill="none" stroke="#d6b782" stroke-width="2"/>
+  <path d="m80 410 8 7-8 7" fill="none" stroke="#acbda6" stroke-width="2.5"/>
+  <rect x="101" y="407" width="10" height="18" fill="#d6b782"/>
+</svg>
